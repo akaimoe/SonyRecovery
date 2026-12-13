@@ -1,0 +1,3 @@
+# Build-only dependencies. Runtime dependencies: requirements.txt.
+pyinstaller>=6.0
+numpy>=1.20

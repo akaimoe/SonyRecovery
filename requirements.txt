@@ -1,0 +1,5 @@
+numpy>=1.20
+
+# The GUI uses tkinter, which ships with Python; no extra package is needed.
+# If Python was installed without tcl/tk, rerun the installer and enable
+# "tcl/tk and IDLE".

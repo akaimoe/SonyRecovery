@@ -1,0 +1,18 @@
+{
+ "model": "Sony A7C2 / A7C II",
+ "verified": true,
+ "marker": "ILCE-7CM2",
+ "marker_offset": 276,
+ "cluster": 131072,
+ "meta_sample": 19456,
+ "samples_per_cycle": 24,
+ "meta_chunk": 466944,
+ "frames_per_cycle": 24,
+ "fps": 50.0,
+ "cycle_seconds": 0.48,
+ "audio_chunk": 92160,
+ "audio_rate": 48000,
+ "audio_channels": 2,
+ "codec": "h264",
+ "resolution": "3840x2160"
+}
